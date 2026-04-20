@@ -1,0 +1,43 @@
+{
+  "order": 21,
+  "unit": 21,
+  "category": "core-structures",
+  "slug": "passive-is-done-was-done",
+  "title": "is done / was done",
+  "shortDescription": "Use the passive when the action is more important than the person doing it.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use is done and was done in simple passive sentences.",
+    "summary": "Use is or was plus the past participle. Example: The cake is made here. The room was cleaned yesterday."
+  },
+  "examples": [
+    "English is spoken here.",
+    "The window was opened by Tom.",
+    "The cake is made every morning.",
+    "The floor was cleaned yesterday."
+  ],
+  "reading": {
+    "title": "At the Bakery",
+    "text": "Bread is made early every morning at the bakery. Cakes are also made there. Yesterday, a big birthday cake was finished at noon. In the afternoon, fresh bread was sold to many people."
+  },
+  "vocabulary": [
+    { "word": "bakery", "translation": "пекарня" },
+    { "word": "fresh", "translation": "свежий" },
+    { "word": "finished", "translation": "закончен" },
+    { "word": "sold", "translation": "продан" },
+    { "word": "people", "translation": "люди" }
+  ],
+  "exercises": [
+    { "id": "pass-1", "type": "fill-in", "prompt": "The room ___ cleaned yesterday.", "answer": "was" },
+    { "id": "pass-2", "type": "fill-in", "prompt": "Bread is ___ here every day. (make)", "answer": "made" },
+    {
+      "id": "pass-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["The food is cooked here.", "The food is cook here.", "The food cooked here."],
+      "answer": "The food is cooked here."
+    },
+    { "id": "pass-4", "type": "fill-in", "prompt": "The window ___ opened this morning.", "answer": "was" },
+    { "id": "pass-5", "type": "fill-in", "prompt": "English is ___ in our class. (speak)", "answer": "spoken" }
+  ]
+}

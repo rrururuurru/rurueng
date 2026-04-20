@@ -1,0 +1,43 @@
+{
+  "order": 19,
+  "unit": 19,
+  "category": "present-perfect",
+  "slug": "for-since-ago",
+  "title": "for / since / ago",
+  "shortDescription": "Use for and since with time up to now, and ago with finished past time.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Choose between for, since, and ago.",
+    "summary": "Use for with a length of time, since with a starting point, and ago with the past simple for finished time."
+  },
+  "examples": [
+    "I have lived here for two years.",
+    "She has been here since Monday.",
+    "We met three days ago.",
+    "He started school a month ago."
+  ],
+  "reading": {
+    "title": "Our New House",
+    "text": "We moved into our new house two months ago. We have lived here since April. My parents have worked on the garden for many weeks. Now the house feels warm, quiet, and comfortable."
+  },
+  "vocabulary": [
+    { "word": "moved", "translation": "переехали" },
+    { "word": "months ago", "translation": "два месяца назад" },
+    { "word": "garden", "translation": "сад" },
+    { "word": "weeks", "translation": "недели" },
+    { "word": "comfortable", "translation": "уютный" }
+  ],
+  "exercises": [
+    { "id": "fsa-1", "type": "fill-in", "prompt": "I have studied English ___ three years.", "answer": "for" },
+    { "id": "fsa-2", "type": "fill-in", "prompt": "She has lived here ___ June.", "answer": "since" },
+    {
+      "id": "fsa-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["We met two days ago.", "We have met two days ago.", "We meet two days ago."],
+      "answer": "We met two days ago."
+    },
+    { "id": "fsa-4", "type": "fill-in", "prompt": "My brother came home an hour ___", "answer": "ago" },
+    { "id": "fsa-5", "type": "fill-in", "prompt": "They have been at school ___ morning.", "answer": "since" }
+  ]
+}

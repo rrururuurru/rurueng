@@ -1,0 +1,82 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String         @id @default(cuid())
+  name         String
+  email        String         @unique
+  passwordHash String         @map("password_hash")
+  avatarUrl    String?        @map("avatar_url")
+  bio          String?
+  learningGoal String?        @map("learning_goal")
+  createdAt    DateTime       @default(now()) @map("created_at")
+  updatedAt    DateTime       @updatedAt @map("updated_at")
+  progress     UserProgress[]
+  stats        UserStats?
+  achievements Achievement[]
+  reviews      ReviewHistory[]
+
+  @@map("users")
+}
+
+model UserProgress {
+  id           String    @id @default(cuid())
+  userId       String    @map("user_id")
+  lessonSlug   String    @map("lesson_slug")
+  completed    Boolean   @default(false)
+  score        Int       @default(0)
+  totalQuestions Int     @default(0) @map("total_questions")
+  lastOpenedAt DateTime? @map("last_opened_at")
+  completedAt  DateTime? @map("completed_at")
+  step         Int?      
+  perfect      Boolean   @default(false)
+  fixedMistakes Boolean  @default(false) @map("fixed_mistakes")
+  reviewed     Boolean   @default(false)
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonSlug])
+  @@map("user_progress")
+}
+
+model UserStats {
+  id               String    @id @default(cuid())
+  userId           String    @unique @map("user_id")
+  streak           Int       @default(0)
+  totalStudyTime   Int       @default(0) @map("total_study_time")
+  achievementsCount Int      @default(0) @map("achievements_count")
+  lastActivityAt   DateTime? @map("last_activity_at")
+  activityDays     String[]  @default([]) @map("activity_days")
+  weeklyGoalDays   Int       @default(3) @map("weekly_goal_days")
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_stats")
+}
+
+model Achievement {
+  id         String   @id @default(cuid())
+  userId     String   @map("user_id")
+  key        String
+  title      String
+  unlockedAt DateTime @map("unlocked_at")
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, key])
+  @@map("achievements")
+}
+
+model ReviewHistory {
+  id         String   @id @default(cuid())
+  userId     String   @map("user_id")
+  categoryKey String? @map("category_key")
+  lessonSlug String   @map("lesson_slug")
+  reviewedAt DateTime @default(now()) @map("reviewed_at")
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("review_history")
+}

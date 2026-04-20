@@ -1,0 +1,43 @@
+{
+  "order": 16,
+  "unit": 16,
+  "category": "present-perfect",
+  "slug": "just-already-yet",
+  "title": "just / already / yet",
+  "shortDescription": "Use just, already, and yet with the present perfect.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use just, already, and yet to show time around now.",
+    "summary": "Use just for a very recent action, already for something done earlier than expected, and yet in questions or negatives."
+  },
+  "examples": [
+    "I have just finished my work.",
+    "She has already eaten lunch.",
+    "Have you done your homework yet?",
+    "We haven't left yet."
+  ],
+  "reading": {
+    "title": "Before the Film",
+    "text": "Our family is getting ready to watch a film. Dad has already made popcorn. My sister has just found the remote. I haven't sat down yet because I am bringing blankets. The film hasn't started yet."
+  },
+  "vocabulary": [
+    { "word": "already", "translation": "уже" },
+    { "word": "just", "translation": "только что" },
+    { "word": "yet", "translation": "еще" },
+    { "word": "remote", "translation": "пульт" },
+    { "word": "blanket", "translation": "плед" }
+  ],
+  "exercises": [
+    { "id": "jay-1", "type": "fill-in", "prompt": "I have ___ eaten lunch.", "answer": "already" },
+    { "id": "jay-2", "type": "fill-in", "prompt": "She has ___ come home.", "answer": "just" },
+    {
+      "id": "jay-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["Have you finished yet?", "Have you yet finished?", "Did you finished yet?"],
+      "answer": "Have you finished yet?"
+    },
+    { "id": "jay-4", "type": "fill-in", "prompt": "We haven't left ___", "answer": "yet" },
+    { "id": "jay-5", "type": "fill-in", "prompt": "My brother has ___ cleaned his bike.", "answer": "already" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "order": 12,
+  "unit": 12,
+  "category": "past",
+  "slug": "past-simple-negative-and-questions",
+  "title": "Past Simple Negative and Questions",
+  "shortDescription": "Use didn't and did to talk about past actions in negatives and questions.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use did not and did in the past simple.",
+    "summary": "Use didn't for negatives and Did... ? for questions. The main verb stays simple: I didn't play. Did you play?"
+  },
+  "examples": [
+    "I didn't walk to school yesterday.",
+    "She didn't watch TV.",
+    "Did you see your teacher?",
+    "Did they play in the park?"
+  ],
+  "reading": {
+    "title": "After the Weekend",
+    "text": "On Monday, our teacher asked, 'Did you have a good weekend?' Some children smiled. Amir said, 'I didn't go out because it rained.' Liza said, 'Did you visit your aunt?' Amir said, 'No, I didn't.'"
+  },
+  "vocabulary": [
+    { "word": "weekend", "translation": "выходные" },
+    { "word": "go out", "translation": "выходить" },
+    { "word": "because", "translation": "потому что" },
+    { "word": "visit", "translation": "навещать" },
+    { "word": "asked", "translation": "спросил" }
+  ],
+  "exercises": [
+    { "id": "pastq-1", "type": "fill-in", "prompt": "I ___ go to bed late.", "answer": "didn't" },
+    { "id": "pastq-2", "type": "fill-in", "prompt": "___ you play football yesterday?", "answer": "Did" },
+    {
+      "id": "pastq-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["She didn't watched TV.", "She didn't watch TV.", "She not watch TV."],
+      "answer": "She didn't watch TV."
+    },
+    { "id": "pastq-4", "type": "fill-in", "prompt": "They ___ visit the museum.", "answer": "didn't" },
+    { "id": "pastq-5", "type": "fill-in", "prompt": "___ he clean his room?", "answer": "Did" }
+  ]
+}

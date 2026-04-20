@@ -1,0 +1,43 @@
+{
+  "order": 3,
+  "unit": 3,
+  "category": "present",
+  "slug": "present-continuous",
+  "title": "Present Continuous",
+  "shortDescription": "Use the present continuous for actions happening now.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use am, is, are plus verb + ing.",
+    "summary": "Use the present continuous for something happening now or around now. For example: I am reading, she is writing, they are playing."
+  },
+  "examples": [
+    "I am reading a story.",
+    "He is running in the park.",
+    "We are doing our homework.",
+    "The baby is sleeping."
+  ],
+  "reading": {
+    "title": "After School Now",
+    "text": "It is four o'clock now. Mina is sitting at her desk. She is doing her homework. Her brother is drawing a picture. Their mother is making tea. Outside, children are playing in the street."
+  },
+  "vocabulary": [
+    { "word": "desk", "translation": "стол" },
+    { "word": "drawing", "translation": "рисует" },
+    { "word": "picture", "translation": "рисунок" },
+    { "word": "making", "translation": "готовит" },
+    { "word": "outside", "translation": "снаружи" }
+  ],
+  "exercises": [
+    { "id": "pc-1", "type": "fill-in", "prompt": "She is ___ a book now.", "answer": "reading" },
+    { "id": "pc-2", "type": "fill-in", "prompt": "They are ___ football.", "answer": "playing" },
+    {
+      "id": "pc-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["I am eat lunch.", "I eating lunch.", "I am eating lunch."],
+      "answer": "I am eating lunch."
+    },
+    { "id": "pc-4", "type": "fill-in", "prompt": "We are ___ TV.", "answer": "watching" },
+    { "id": "pc-5", "type": "fill-in", "prompt": "He is ___ to music.", "answer": "listening" }
+  ]
+}

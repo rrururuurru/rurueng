@@ -1,0 +1,43 @@
+{
+  "order": 1,
+  "unit": 1,
+  "category": "present",
+  "slug": "am-is-are",
+  "title": "am / is / are",
+  "shortDescription": "Use am, is, and are to talk about people and things now.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use am, is, and are in simple present sentences.",
+    "summary": "Use am with I. Use is with he, she, it, and one person or thing. Use are with you, we, they, and plural nouns."
+  },
+  "examples": [
+    "I am ten years old.",
+    "She is happy today.",
+    "We are in the library.",
+    "The books are new."
+  ],
+  "reading": {
+    "title": "In Our Classroom",
+    "text": "I am in Class 3A. My teacher is kind and calm. My best friend is Ali. We are near the window. The desks are clean, and the walls are white. Our classroom is bright and friendly."
+  },
+  "vocabulary": [
+    { "word": "teacher", "translation": "учитель" },
+    { "word": "kind", "translation": "добрый" },
+    { "word": "window", "translation": "окно" },
+    { "word": "desk", "translation": "парта" },
+    { "word": "bright", "translation": "светлый" }
+  ],
+  "exercises": [
+    { "id": "am-is-are-1", "type": "fill-in", "prompt": "I ___ happy today.", "answer": "am" },
+    { "id": "am-is-are-2", "type": "fill-in", "prompt": "She ___ my sister.", "answer": "is" },
+    { "id": "am-is-are-3", "type": "fill-in", "prompt": "They ___ at school now.", "answer": "are" },
+    {
+      "id": "am-is-are-4",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["He are tall.", "He is tall.", "He am tall."],
+      "answer": "He is tall."
+    },
+    { "id": "am-is-are-5", "type": "fill-in", "prompt": "The bags ___ under the table.", "answer": "are" }
+  ]
+}

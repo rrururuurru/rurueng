@@ -1,0 +1,43 @@
+{
+  "order": 5,
+  "unit": 5,
+  "category": "present",
+  "slug": "present-simple",
+  "title": "Present Simple",
+  "shortDescription": "Use the present simple for habits, routines, and facts.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use the base verb for routines and things that are usually true.",
+    "summary": "Use the present simple for habits and facts. Add -s or -es with he, she, and it."
+  },
+  "examples": [
+    "I walk to school every day.",
+    "She likes oranges.",
+    "They play after class.",
+    "My father works at a shop."
+  ],
+  "reading": {
+    "title": "Leo's Morning",
+    "text": "Leo gets up at seven every day. He washes his face and eats breakfast with his family. Then he walks to school. At school, he studies English and reads short stories. After school, he plays in the yard."
+  },
+  "vocabulary": [
+    { "word": "gets up", "translation": "встает" },
+    { "word": "breakfast", "translation": "завтрак" },
+    { "word": "studies", "translation": "учится" },
+    { "word": "stories", "translation": "истории" },
+    { "word": "yard", "translation": "двор" }
+  ],
+  "exercises": [
+    { "id": "ps-1", "type": "fill-in", "prompt": "He ___ milk in the morning.", "answer": "drinks" },
+    { "id": "ps-2", "type": "fill-in", "prompt": "They ___ to school every day.", "answer": "walk" },
+    {
+      "id": "ps-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["She plays tennis.", "She play tennis.", "She playing tennis."],
+      "answer": "She plays tennis."
+    },
+    { "id": "ps-4", "type": "fill-in", "prompt": "My sister ___ English at school.", "answer": "studies" },
+    { "id": "ps-5", "type": "fill-in", "prompt": "We ___ dinner at six.", "answer": "eat" }
+  ]
+}

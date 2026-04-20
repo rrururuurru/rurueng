@@ -1,0 +1,43 @@
+{
+  "order": 4,
+  "unit": 4,
+  "category": "present",
+  "slug": "present-continuous-questions",
+  "title": "Present Continuous (questions)",
+  "shortDescription": "Ask about actions happening now with am, is, or are.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Put am, is, or are before the subject in a present continuous question.",
+    "summary": "Use Am I...?, Is she...?, and Are they...? Then use the verb with -ing. Example: Are you coming?"
+  },
+  "examples": [
+    "Are you doing your homework?",
+    "Is he sleeping now?",
+    "Are they playing outside?",
+    "Am I speaking too fast?"
+  ],
+  "reading": {
+    "title": "At the Park",
+    "text": "Mia and her father are in the park. Mia is looking at the lake. 'Are the ducks swimming?' she asks. 'Yes, they are,' her father says. 'Is that boy feeding them?' 'No, he isn't. He is taking a photo.'"
+  },
+  "vocabulary": [
+    { "word": "lake", "translation": "озеро" },
+    { "word": "duck", "translation": "утка" },
+    { "word": "feeding", "translation": "кормит" },
+    { "word": "photo", "translation": "фото" },
+    { "word": "park", "translation": "парк" }
+  ],
+  "exercises": [
+    { "id": "pcq-1", "type": "fill-in", "prompt": "___ she writing now?", "answer": "Is" },
+    { "id": "pcq-2", "type": "fill-in", "prompt": "Are they ___ TV?", "answer": "watching" },
+    {
+      "id": "pcq-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct question.",
+      "options": ["Are you listening?", "You are listening?", "Is you listening?"],
+      "answer": "Are you listening?"
+    },
+    { "id": "pcq-4", "type": "fill-in", "prompt": "___ he running in the park?", "answer": "Is" },
+    { "id": "pcq-5", "type": "fill-in", "prompt": "Am I ___ the answer correctly?", "answer": "saying" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "order": 7,
+  "unit": 7,
+  "category": "present",
+  "slug": "present-simple-questions",
+  "title": "Present Simple Questions",
+  "shortDescription": "Use do and does to ask about routines and habits.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Make present simple questions with do and does.",
+    "summary": "Use Do with I, you, we, and they. Use Does with he, she, and it. The main verb stays simple: Does she walk?"
+  },
+  "examples": [
+    "Do you like apples?",
+    "Does he play football?",
+    "Do they live near the school?",
+    "Does your mother cook dinner?"
+  ],
+  "reading": {
+    "title": "Questions at Lunch",
+    "text": "At lunch, Ben asks his friend, 'Do you bring food from home?' His friend smiles and says, 'Yes, I do.' Then Ben asks, 'Does your sister study here, too?' 'No, she doesn't. She studies at another school.'"
+  },
+  "vocabulary": [
+    { "word": "bring", "translation": "приносить" },
+    { "word": "from home", "translation": "из дома" },
+    { "word": "smiles", "translation": "улыбается" },
+    { "word": "another", "translation": "другой" },
+    { "word": "lunch", "translation": "обед" }
+  ],
+  "exercises": [
+    { "id": "psq-1", "type": "fill-in", "prompt": "___ you like apples?", "answer": "Do" },
+    { "id": "psq-2", "type": "fill-in", "prompt": "___ she walk to school?", "answer": "Does" },
+    {
+      "id": "psq-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct question.",
+      "options": ["Do he play chess?", "Does he play chess?", "Does he plays chess?"],
+      "answer": "Does he play chess?"
+    },
+    { "id": "psq-4", "type": "fill-in", "prompt": "___ they live near here?", "answer": "Do" },
+    { "id": "psq-5", "type": "fill-in", "prompt": "___ your father work on Sunday?", "answer": "Does" }
+  ]
+}

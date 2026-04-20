@@ -1,0 +1,43 @@
+{
+  "order": 9,
+  "unit": 9,
+  "category": "present",
+  "slug": "have-have-got",
+  "title": "have / have got",
+  "shortDescription": "Use have and have got to talk about family, things, and features.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use have or have got to show possession.",
+    "summary": "Use have with I, you, we, and they. Use has with he, she, and it. In spoken English, have got and has got are also common."
+  },
+  "examples": [
+    "I have a blue bag.",
+    "She has two brothers.",
+    "We have got a small garden.",
+    "He has got brown eyes."
+  ],
+  "reading": {
+    "title": "My Family",
+    "text": "I have a small family. I have got one brother and one sister. My brother has a red bike. My sister has got a doll with long hair. We have a little dog, too. It has a short tail."
+  },
+  "vocabulary": [
+    { "word": "family", "translation": "семья" },
+    { "word": "brother", "translation": "брат" },
+    { "word": "sister", "translation": "сестра" },
+    { "word": "doll", "translation": "кукла" },
+    { "word": "tail", "translation": "хвост" }
+  ],
+  "exercises": [
+    { "id": "have-1", "type": "fill-in", "prompt": "She ___ a blue pencil case.", "answer": "has" },
+    { "id": "have-2", "type": "fill-in", "prompt": "We have ___ a garden.", "answer": "got" },
+    {
+      "id": "have-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["He have got a bike.", "He has got a bike.", "He got has a bike."],
+      "answer": "He has got a bike."
+    },
+    { "id": "have-4", "type": "fill-in", "prompt": "I ___ two cousins.", "answer": "have" },
+    { "id": "have-5", "type": "fill-in", "prompt": "My cat has ___ green eyes.", "answer": "got" }
+  ]
+}

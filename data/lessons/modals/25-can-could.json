@@ -1,0 +1,43 @@
+{
+  "order": 25,
+  "unit": 25,
+  "category": "modals",
+  "slug": "can-could",
+  "title": "can / could",
+  "shortDescription": "Use can for ability now and could for ability in the past or polite requests.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use can and could with the base verb.",
+    "summary": "Use can for present ability and polite permission. Use could for past ability and polite requests. The verb after can or could stays simple."
+  },
+  "examples": [
+    "I can swim.",
+    "She can speak English.",
+    "My father could run fast when he was young.",
+    "Could you help me, please?"
+  ],
+  "reading": {
+    "title": "At the Pool",
+    "text": "Lena can swim very well now. She goes to the pool every week. Her little brother cannot swim yet, but he can float with help. Their father says, 'I could swim when I was five.' Lena smiles and says, 'Could you teach him too?'"
+  },
+  "vocabulary": [
+    { "word": "swim", "translation": "плавать" },
+    { "word": "pool", "translation": "бассейн" },
+    { "word": "float", "translation": "держаться на воде" },
+    { "word": "teach", "translation": "учить" },
+    { "word": "yet", "translation": "еще" }
+  ],
+  "exercises": [
+    { "id": "cc-1", "type": "fill-in", "prompt": "I ___ ride a bike.", "answer": "can" },
+    { "id": "cc-2", "type": "fill-in", "prompt": "My mother ___ play the piano when she was young.", "answer": "could" },
+    {
+      "id": "cc-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["Could you help me, please?", "Could you helps me, please?", "Can you helped me, please?"],
+      "answer": "Could you help me, please?"
+    },
+    { "id": "cc-4", "type": "fill-in", "prompt": "She ___ speak two languages.", "answer": "can" },
+    { "id": "cc-5", "type": "fill-in", "prompt": "He ___ not swim when he was three.", "answer": "could" }
+  ]
+}

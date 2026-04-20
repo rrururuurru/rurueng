@@ -1,0 +1,43 @@
+{
+  "order": 2,
+  "unit": 2,
+  "category": "present",
+  "slug": "am-is-are-questions",
+  "title": "am / is / are (questions)",
+  "shortDescription": "Use am, is, and are at the start of a sentence to ask simple questions.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Make yes/no questions with am, is, and are.",
+    "summary": "Put am, is, or are before the subject. For short answers, say Yes, I am or No, they are not."
+  },
+  "examples": [
+    "Are you ready?",
+    "Is he in the kitchen?",
+    "Am I late?",
+    "Are the children tired?"
+  ],
+  "reading": {
+    "title": "Before the School Trip",
+    "text": "It is trip day. The teacher looks around the bus. 'Are you all here?' she asks. 'Is Nina with you?' she asks Sam. 'Yes, she is,' he says. 'Are the bags on the bus?' 'Yes, they are.'"
+  },
+  "vocabulary": [
+    { "word": "trip", "translation": "поездка" },
+    { "word": "bus", "translation": "автобус" },
+    { "word": "with", "translation": "с" },
+    { "word": "bag", "translation": "сумка" },
+    { "word": "ask", "translation": "спрашивать" }
+  ],
+  "exercises": [
+    { "id": "be-q-1", "type": "fill-in", "prompt": "___ you at home now?", "answer": "Are" },
+    { "id": "be-q-2", "type": "fill-in", "prompt": "___ she your teacher?", "answer": "Is" },
+    {
+      "id": "be-q-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct question.",
+      "options": ["Are they in class?", "They are in class?", "Is they in class?"],
+      "answer": "Are they in class?"
+    },
+    { "id": "be-q-4", "type": "fill-in", "prompt": "___ I early?", "answer": "Am" },
+    { "id": "be-q-5", "type": "fill-in", "prompt": "___ the books new?", "answer": "Are" }
+  ]
+}

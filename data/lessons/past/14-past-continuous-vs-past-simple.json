@@ -1,0 +1,47 @@
+{
+  "order": 14,
+  "unit": 14,
+  "category": "past",
+  "slug": "past-continuous-vs-past-simple",
+  "title": "Past Continuous vs Past Simple",
+  "shortDescription": "Use the past continuous for the background and the past simple for the main event.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use two past tenses together in one story.",
+    "summary": "Use the past continuous for a longer action and the past simple for a shorter action that happened during it. Example: I was reading when the phone rang."
+  },
+  "examples": [
+    "I was sleeping when my mother called.",
+    "They were playing when it started to rain.",
+    "We were walking home when we saw a dog.",
+    "She dropped her book while she was running."
+  ],
+  "reading": {
+    "title": "A Loud Noise",
+    "text": "Last night, I was doing my homework when I heard a loud noise outside. My father was washing the dishes, and my brother was watching TV. We all looked out of the window, but we saw only a cat."
+  },
+  "vocabulary": [
+    { "word": "heard", "translation": "услышал" },
+    { "word": "noise", "translation": "шум" },
+    { "word": "washing", "translation": "мыл" },
+    { "word": "looked", "translation": "посмотрели" },
+    { "word": "only", "translation": "только" }
+  ],
+  "exercises": [
+    { "id": "mixpast-1", "type": "fill-in", "prompt": "I was ___ when the bell rang. (study)", "answer": "studying" },
+    { "id": "mixpast-2", "type": "fill-in", "prompt": "They ___ a dog while they were walking. (see)", "answer": "saw" },
+    {
+      "id": "mixpast-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "She was sleeping when the baby cried.",
+        "She slept when the baby was crying.",
+        "She was sleep when the baby cried."
+      ],
+      "answer": "She was sleeping when the baby cried."
+    },
+    { "id": "mixpast-4", "type": "fill-in", "prompt": "We were ___ football when it started to rain. (play)", "answer": "playing" },
+    { "id": "mixpast-5", "type": "fill-in", "prompt": "My mother ___ me while I was reading. (call)", "answer": "called" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "order": 24,
+  "unit": 24,
+  "category": "future",
+  "slug": "will-shall",
+  "title": "will / shall",
+  "shortDescription": "Use will for future ideas and shall for offers and suggestions.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use will for predictions and quick decisions.",
+    "summary": "Use will for future facts, promises, and decisions made now. Shall is often used with I or we for offers and suggestions."
+  },
+  "examples": [
+    "I will help you.",
+    "It will be sunny tomorrow.",
+    "Shall I open the window?",
+    "Shall we start?"
+  ],
+  "reading": {
+    "title": "A Cloudy Morning",
+    "text": "The sky is gray today. My father says, 'It will rain later.' My mother says, 'Shall I take an umbrella for you?' I smile and say, 'Yes, please.' My little brother says, 'We will stay inside and play games.'"
+  },
+  "vocabulary": [
+    { "word": "gray", "translation": "серый" },
+    { "word": "later", "translation": "позже" },
+    { "word": "umbrella", "translation": "зонт" },
+    { "word": "inside", "translation": "внутри" },
+    { "word": "games", "translation": "игры" }
+  ],
+  "exercises": [
+    { "id": "will-1", "type": "fill-in", "prompt": "I ___ help you with your bag.", "answer": "will" },
+    { "id": "will-2", "type": "fill-in", "prompt": "___ I open the door?", "answer": "Shall" },
+    {
+      "id": "will-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["It will be cold tomorrow.", "It is will be cold tomorrow.", "It will cold tomorrow."],
+      "answer": "It will be cold tomorrow."
+    },
+    { "id": "will-4", "type": "fill-in", "prompt": "We ___ start after lunch.", "answer": "will" },
+    { "id": "will-5", "type": "fill-in", "prompt": "___ we go home now?", "answer": "Shall" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "order": 23,
+  "unit": 23,
+  "category": "future",
+  "slug": "going-to",
+  "title": "going to",
+  "shortDescription": "Use going to for plans and when something is likely to happen.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use am, is, are going to plus the base verb.",
+    "summary": "Use going to for intentions and predictions. Example: I am going to study tonight. Look at the clouds. It is going to rain."
+  },
+  "examples": [
+    "I am going to clean my room.",
+    "She is going to buy a new bag.",
+    "We are going to watch a film.",
+    "It is going to rain."
+  ],
+  "reading": {
+    "title": "Saturday Morning",
+    "text": "It is Saturday morning, and our family has plans. My mother is going to visit the market. My father is going to wash the car. I am going to help my little sister with her homework. In the evening, we are all going to watch a film."
+  },
+  "vocabulary": [
+    { "word": "market", "translation": "рынок" },
+    { "word": "wash", "translation": "мыть" },
+    { "word": "help", "translation": "помогать" },
+    { "word": "evening", "translation": "вечер" },
+    { "word": "plans", "translation": "планы" }
+  ],
+  "exercises": [
+    { "id": "gt-1", "type": "fill-in", "prompt": "I am going to ___ my room. (clean)", "answer": "clean" },
+    { "id": "gt-2", "type": "fill-in", "prompt": "She is going to ___ a cake. (make)", "answer": "make" },
+    {
+      "id": "gt-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["They are going to play tennis.", "They going to play tennis.", "They are go to play tennis."],
+      "answer": "They are going to play tennis."
+    },
+    { "id": "gt-4", "type": "fill-in", "prompt": "We are going to ___ the museum. (visit)", "answer": "visit" },
+    { "id": "gt-5", "type": "fill-in", "prompt": "It is going to ___ soon. (rain)", "answer": "rain" }
+  ]
+}

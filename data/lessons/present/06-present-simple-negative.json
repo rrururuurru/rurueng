@@ -1,0 +1,43 @@
+{
+  "order": 6,
+  "unit": 6,
+  "category": "present",
+  "slug": "present-simple-negative",
+  "title": "Present Simple Negative",
+  "shortDescription": "Use don't and doesn't to say something is not part of a routine.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Make negative present simple sentences with do not and does not.",
+    "summary": "Use don't with I, you, we, and they. Use doesn't with he, she, and it. The main verb stays simple: She doesn't play."
+  },
+  "examples": [
+    "I don't like cold tea.",
+    "He doesn't walk to school.",
+    "We don't watch TV in the morning.",
+    "My cat doesn't eat carrots."
+  ],
+  "reading": {
+    "title": "No Milk for Sara",
+    "text": "Sara likes breakfast, but she doesn't drink milk. She doesn't eat eggs, either. She likes bread and fruit. Her brother doesn't like bananas, but he likes apples. They don't leave home before breakfast."
+  },
+  "vocabulary": [
+    { "word": "milk", "translation": "молоко" },
+    { "word": "either", "translation": "тоже не" },
+    { "word": "fruit", "translation": "фрукты" },
+    { "word": "leave", "translation": "выходить" },
+    { "word": "before", "translation": "до" }
+  ],
+  "exercises": [
+    { "id": "psn-1", "type": "fill-in", "prompt": "He ___ like coffee.", "answer": "doesn't" },
+    { "id": "psn-2", "type": "fill-in", "prompt": "They ___ play outside in the rain.", "answer": "don't" },
+    {
+      "id": "psn-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["She doesn't likes fish.", "She doesn't like fish.", "She don't like fish."],
+      "answer": "She doesn't like fish."
+    },
+    { "id": "psn-4", "type": "fill-in", "prompt": "We ___ go to bed late.", "answer": "don't" },
+    { "id": "psn-5", "type": "fill-in", "prompt": "My father ___ watch TV at lunch.", "answer": "doesn't" }
+  ]
+}

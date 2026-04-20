@@ -1,0 +1,43 @@
+{
+  "order": 11,
+  "unit": 11,
+  "category": "past",
+  "slug": "past-simple",
+  "title": "Past Simple",
+  "shortDescription": "Use the past simple for actions that finished in the past.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use regular past verbs for finished actions.",
+    "summary": "We often add -ed to regular verbs in the past simple. Use this tense for actions that happened yesterday, last week, or before now."
+  },
+  "examples": [
+    "We visited grandma yesterday.",
+    "Tom played football after school.",
+    "I watched a funny film.",
+    "She cleaned her room."
+  ],
+  "reading": {
+    "title": "A Rainy Saturday",
+    "text": "Last Saturday, Ben stayed at home because it rained all day. He helped his mother in the kitchen and cleaned his room. In the afternoon, he watched a cartoon and listened to music."
+  },
+  "vocabulary": [
+    { "word": "stayed", "translation": "остался" },
+    { "word": "rained", "translation": "шел дождь" },
+    { "word": "helped", "translation": "помог" },
+    { "word": "cleaned", "translation": "убрал" },
+    { "word": "listened", "translation": "слушал" }
+  ],
+  "exercises": [
+    { "id": "past-1", "type": "fill-in", "prompt": "We ___ football after school. (play)", "answer": "played" },
+    { "id": "past-2", "type": "fill-in", "prompt": "She ___ her room yesterday. (clean)", "answer": "cleaned" },
+    {
+      "id": "past-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["I watched TV yesterday.", "I watch TV yesterday.", "I am watched TV yesterday."],
+      "answer": "I watched TV yesterday."
+    },
+    { "id": "past-4", "type": "fill-in", "prompt": "They ___ grandma on Sunday. (visit)", "answer": "visited" },
+    { "id": "past-5", "type": "fill-in", "prompt": "He ___ to music last night. (listen)", "answer": "listened" }
+  ]
+}

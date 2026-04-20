@@ -1,0 +1,43 @@
+{
+  "order": 8,
+  "unit": 8,
+  "category": "present",
+  "slug": "present-continuous-vs-present-simple",
+  "title": "Present Continuous vs Present Simple",
+  "shortDescription": "Use present simple for routines and present continuous for actions happening now.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Choose the right tense for now or usually.",
+    "summary": "Use the present simple for habits: I go to school every day. Use the present continuous for now: I am going to school now."
+  },
+  "examples": [
+    "She plays tennis every Saturday.",
+    "She is playing tennis now.",
+    "We eat lunch at school.",
+    "We are eating lunch now."
+  ],
+  "reading": {
+    "title": "A Busy Afternoon",
+    "text": "Tom usually does his homework after school. Today is different. He is helping his mother in the kitchen now. His sister usually reads in her room, but today she is cleaning the table."
+  },
+  "vocabulary": [
+    { "word": "usually", "translation": "обычно" },
+    { "word": "different", "translation": "другой" },
+    { "word": "helping", "translation": "помогает" },
+    { "word": "kitchen", "translation": "кухня" },
+    { "word": "cleaning", "translation": "убирает" }
+  ],
+  "exercises": [
+    { "id": "mix-1", "type": "fill-in", "prompt": "He ___ to school every day. (go)", "answer": "goes" },
+    { "id": "mix-2", "type": "fill-in", "prompt": "He is ___ to school now. (go)", "answer": "going" },
+    {
+      "id": "mix-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence for a routine.",
+      "options": ["She is reading every night.", "She reads every night.", "She read every night."],
+      "answer": "She reads every night."
+    },
+    { "id": "mix-4", "type": "fill-in", "prompt": "We are ___ dinner now. (eat)", "answer": "eating" },
+    { "id": "mix-5", "type": "fill-in", "prompt": "My brother ___ football on Fridays. (play)", "answer": "plays" }
+  ]
+}

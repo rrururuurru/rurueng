@@ -1,0 +1,43 @@
+{
+  "order": 18,
+  "unit": 18,
+  "category": "present-perfect",
+  "slug": "how-long-have-you",
+  "title": "How long have you...?",
+  "shortDescription": "Use the present perfect to talk about actions and states that continue until now.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Ask and answer with How long have you...?",
+    "summary": "Use this question when something started in the past and is still true now. Example: How long have you lived here?"
+  },
+  "examples": [
+    "How long have you lived here?",
+    "I have lived here for three years.",
+    "How long has she known her friend?",
+    "He has studied English since September."
+  ],
+  "reading": {
+    "title": "A New Neighbor",
+    "text": "We have a new neighbor. My mother asked, 'How long have you lived in this town?' The woman smiled and said, 'I have lived here since May.' Her son said, 'I have gone to this school for only two weeks, but I like it.'"
+  },
+  "vocabulary": [
+    { "word": "neighbor", "translation": "сосед" },
+    { "word": "town", "translation": "город" },
+    { "word": "since", "translation": "с" },
+    { "word": "only", "translation": "только" },
+    { "word": "weeks", "translation": "недели" }
+  ],
+  "exercises": [
+    { "id": "hl-1", "type": "fill-in", "prompt": "How long have you ___ here? (live)", "answer": "lived" },
+    { "id": "hl-2", "type": "fill-in", "prompt": "She has studied English ___ two years.", "answer": "for" },
+    {
+      "id": "hl-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["How long have you known him?", "How long do you know him?", "How long have you know him?"],
+      "answer": "How long have you known him?"
+    },
+    { "id": "hl-4", "type": "fill-in", "prompt": "We have been friends ___ 2022.", "answer": "since" },
+    { "id": "hl-5", "type": "fill-in", "prompt": "My father has worked here ___ ten years.", "answer": "for" }
+  ]
+}

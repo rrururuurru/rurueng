@@ -1,0 +1,43 @@
+{
+  "order": 13,
+  "unit": 13,
+  "category": "past",
+  "slug": "past-continuous",
+  "title": "Past Continuous",
+  "shortDescription": "Use the past continuous for actions that were happening at a past time.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use was or were plus verb + ing.",
+    "summary": "Use the past continuous for an action in progress in the past. Example: I was reading at seven o'clock."
+  },
+  "examples": [
+    "I was doing my homework at six.",
+    "They were playing in the yard.",
+    "She was sleeping when I came home.",
+    "We were walking in the rain."
+  ],
+  "reading": {
+    "title": "At Seven O'clock",
+    "text": "At seven o'clock yesterday evening, our family was busy. My father was cooking dinner. My mother was talking on the phone. I was reading a story, and my little sister was drawing a cat."
+  },
+  "vocabulary": [
+    { "word": "busy", "translation": "занятой" },
+    { "word": "cooking", "translation": "готовил" },
+    { "word": "phone", "translation": "телефон" },
+    { "word": "story", "translation": "рассказ" },
+    { "word": "drawing", "translation": "рисовала" }
+  ],
+  "exercises": [
+    { "id": "pcont-1", "type": "fill-in", "prompt": "She was ___ a book. (read)", "answer": "reading" },
+    { "id": "pcont-2", "type": "fill-in", "prompt": "They were ___ in the park. (play)", "answer": "playing" },
+    {
+      "id": "pcont-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["We were watching TV.", "We was watching TV.", "We watching TV."],
+      "answer": "We were watching TV."
+    },
+    { "id": "pcont-4", "type": "fill-in", "prompt": "I was ___ dinner at six. (eat)", "answer": "eating" },
+    { "id": "pcont-5", "type": "fill-in", "prompt": "He was ___ home. (walk)", "answer": "walking" }
+  ]
+}

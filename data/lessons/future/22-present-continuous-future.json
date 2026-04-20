@@ -1,0 +1,43 @@
+{
+  "order": 22,
+  "unit": 22,
+  "category": "future",
+  "slug": "present-continuous-for-future",
+  "title": "Present Continuous for Future Arrangements",
+  "shortDescription": "Use the present continuous for fixed plans in the near future.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use am, is, are plus verb + ing for arranged future plans.",
+    "summary": "When the plan is fixed, we can use the present continuous for the future. Example: We are visiting Grandma on Saturday."
+  },
+  "examples": [
+    "I am meeting my friend tomorrow.",
+    "She is going to the dentist on Friday.",
+    "We are playing a match this afternoon.",
+    "They are coming to dinner tonight."
+  ],
+  "reading": {
+    "title": "Weekend Plans",
+    "text": "Our weekend is full. On Saturday morning, we are visiting my grandparents. In the afternoon, my brother is playing football with his team. On Sunday, my parents are meeting friends, and I am going to the cinema with my cousin."
+  },
+  "vocabulary": [
+    { "word": "weekend", "translation": "выходные" },
+    { "word": "grandparents", "translation": "бабушка и дедушка" },
+    { "word": "team", "translation": "команда" },
+    { "word": "meeting", "translation": "встречаются" },
+    { "word": "cousin", "translation": "двоюродный брат / сестра" }
+  ],
+  "exercises": [
+    { "id": "futpc-1", "type": "fill-in", "prompt": "We are ___ Grandma tomorrow. (visit)", "answer": "visiting" },
+    { "id": "futpc-2", "type": "fill-in", "prompt": "She is ___ her friend tonight. (meet)", "answer": "meeting" },
+    {
+      "id": "futpc-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["I am going to the dentist on Friday.", "I go to the dentist on Friday now.", "I am go to the dentist on Friday."],
+      "answer": "I am going to the dentist on Friday."
+    },
+    { "id": "futpc-4", "type": "fill-in", "prompt": "They are ___ dinner with us tonight. (have)", "answer": "having" },
+    { "id": "futpc-5", "type": "fill-in", "prompt": "My teacher is ___ us tomorrow. (see)", "answer": "seeing" }
+  ]
+}

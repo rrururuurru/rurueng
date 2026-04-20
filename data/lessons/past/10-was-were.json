@@ -1,0 +1,43 @@
+{
+  "order": 10,
+  "unit": 10,
+  "category": "past",
+  "slug": "was-were",
+  "title": "was / were",
+  "shortDescription": "Use was and were to talk about people and things in the past.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use was and were for past time.",
+    "summary": "Use was with I, he, she, and it. Use were with you, we, they, and plural nouns. These words talk about the past."
+  },
+  "examples": [
+    "I was at home yesterday.",
+    "She was tired after school.",
+    "We were in the park.",
+    "The shops were closed."
+  ],
+  "reading": {
+    "title": "Yesterday at the Zoo",
+    "text": "Yesterday, we were at the zoo. The weather was sunny and warm. My little brother was very excited. The monkeys were funny, and the lions were asleep. It was a happy day."
+  },
+  "vocabulary": [
+    { "word": "zoo", "translation": "зоопарк" },
+    { "word": "sunny", "translation": "солнечный" },
+    { "word": "excited", "translation": "взволнованный" },
+    { "word": "funny", "translation": "смешной" },
+    { "word": "asleep", "translation": "спящий" }
+  ],
+  "exercises": [
+    { "id": "ww-1", "type": "fill-in", "prompt": "I ___ at school yesterday.", "answer": "was" },
+    { "id": "ww-2", "type": "fill-in", "prompt": "They ___ very happy.", "answer": "were" },
+    {
+      "id": "ww-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["She were late.", "She was late.", "She is late."],
+      "answer": "She was late."
+    },
+    { "id": "ww-4", "type": "fill-in", "prompt": "The books ___ on the floor.", "answer": "were" },
+    { "id": "ww-5", "type": "fill-in", "prompt": "It ___ cold last night.", "answer": "was" }
+  ]
+}

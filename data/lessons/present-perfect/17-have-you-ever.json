@@ -1,0 +1,43 @@
+{
+  "order": 17,
+  "unit": 17,
+  "category": "present-perfect",
+  "slug": "have-you-ever",
+  "title": "Have you ever...?",
+  "shortDescription": "Use ever in present perfect questions about life experience.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Ask about experiences with Have you ever...?",
+    "summary": "Use ever in questions about any time in a person's life until now. Example: Have you ever ridden a horse?"
+  },
+  "examples": [
+    "Have you ever seen snow?",
+    "Has she ever visited a zoo?",
+    "I have never flown on a plane.",
+    "We have never eaten sushi."
+  ],
+  "reading": {
+    "title": "Talking in Class",
+    "text": "Today, our teacher asked us fun questions. 'Have you ever seen the sea?' she asked. Some children said yes. Then she asked, 'Have you ever ridden a horse?' My friend smiled and said, 'No, I haven't, but I want to.'"
+  },
+  "vocabulary": [
+    { "word": "ever", "translation": "когда-нибудь" },
+    { "word": "sea", "translation": "море" },
+    { "word": "ridden", "translation": "ездил верхом" },
+    { "word": "smiled", "translation": "улыбнулся" },
+    { "word": "want to", "translation": "хотеть" }
+  ],
+  "exercises": [
+    { "id": "ever-1", "type": "fill-in", "prompt": "Have you ___ seen snow?", "answer": "ever" },
+    { "id": "ever-2", "type": "fill-in", "prompt": "She has never ___ a plane. (see)", "answer": "seen" },
+    {
+      "id": "ever-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct question.",
+      "options": ["Have you ever eaten sushi?", "Did you ever eaten sushi?", "Have you ever eat sushi?"],
+      "answer": "Have you ever eaten sushi?"
+    },
+    { "id": "ever-4", "type": "fill-in", "prompt": "Have they ever ___ a horse? (ride)", "answer": "ridden" },
+    { "id": "ever-5", "type": "fill-in", "prompt": "I have never ___ to Spain. (be)", "answer": "been" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "order": 20,
+  "unit": 20,
+  "category": "present-perfect",
+  "slug": "present-perfect-vs-past-simple",
+  "title": "Present Perfect vs Past Simple",
+  "shortDescription": "Use the present perfect for life up to now and the past simple for a finished past time.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Choose the tense by looking at the time idea.",
+    "summary": "Use the past simple with finished time words like yesterday or last year. Use the present perfect when the exact time is not important."
+  },
+  "examples": [
+    "I visited my aunt last week.",
+    "I have visited my aunt many times.",
+    "She lost her key yesterday.",
+    "She has lost her key."
+  ],
+  "reading": {
+    "title": "My New Book",
+    "text": "I bought a new book yesterday. I have read three chapters already. My sister read it last year, so she knows the story well. I haven't finished it yet, but I like it a lot."
+  },
+  "vocabulary": [
+    { "word": "bought", "translation": "купил" },
+    { "word": "chapters", "translation": "главы" },
+    { "word": "last year", "translation": "в прошлом году" },
+    { "word": "story", "translation": "сюжет" },
+    { "word": "finished", "translation": "закончил" }
+  ],
+  "exercises": [
+    { "id": "ppvsp-1", "type": "fill-in", "prompt": "I ___ my homework yesterday. (finish)", "answer": "finished" },
+    { "id": "ppvsp-2", "type": "fill-in", "prompt": "She has ___ her bag. (lose)", "answer": "lost" },
+    {
+      "id": "ppvsp-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["We have seen that film last week.", "We saw that film last week.", "We have saw that film last week."],
+      "answer": "We saw that film last week."
+    },
+    { "id": "ppvsp-4", "type": "fill-in", "prompt": "They have ___ to the museum many times. (be)", "answer": "been" },
+    { "id": "ppvsp-5", "type": "fill-in", "prompt": "My father ___ home late yesterday. (come)", "answer": "came" }
+  ]
+}

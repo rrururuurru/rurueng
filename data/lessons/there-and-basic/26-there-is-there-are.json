@@ -1,0 +1,43 @@
+{
+  "order": 26,
+  "unit": 26,
+  "category": "there-and-basic",
+  "slug": "there-is-there-are",
+  "title": "there is / there are",
+  "shortDescription": "Use there is for one thing and there are for more than one.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use there is and there are to say what exists in a place.",
+    "summary": "Use there is with one thing and there are with more than one. Example: There is a book on the desk. There are three bags by the door."
+  },
+  "examples": [
+    "There is a cat under the table.",
+    "There are two posters on the wall.",
+    "There is a clock in our class.",
+    "There are many trees in the park."
+  ],
+  "reading": {
+    "title": "In My Bedroom",
+    "text": "My bedroom is small but tidy. There is a bed near the wall. There is a lamp on the desk. There are three books on the shelf and two toys on the floor. There is a small plant by the window."
+  },
+  "vocabulary": [
+    { "word": "tidy", "translation": "аккуратный" },
+    { "word": "lamp", "translation": "лампа" },
+    { "word": "shelf", "translation": "полка" },
+    { "word": "floor", "translation": "пол" },
+    { "word": "plant", "translation": "растение" }
+  ],
+  "exercises": [
+    { "id": "there-1", "type": "fill-in", "prompt": "There ___ a book on the chair.", "answer": "is" },
+    { "id": "there-2", "type": "fill-in", "prompt": "There ___ two apples on the table.", "answer": "are" },
+    {
+      "id": "there-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["There are three pens in the bag.", "There is three pens in the bag.", "There are a pen in the bag."],
+      "answer": "There are three pens in the bag."
+    },
+    { "id": "there-4", "type": "fill-in", "prompt": "There ___ a cat by the window.", "answer": "is" },
+    { "id": "there-5", "type": "fill-in", "prompt": "There ___ many trees in the park.", "answer": "are" }
+  ]
+}

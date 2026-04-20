@@ -1,0 +1,43 @@
+{
+  "order": 15,
+  "unit": 15,
+  "category": "present-perfect",
+  "slug": "present-perfect-have-done",
+  "title": "Present Perfect: have done",
+  "shortDescription": "Use the present perfect to connect a past action with now.",
+  "level": "Elementary",
+  "grammar": {
+    "focus": "Use have or has plus the past participle.",
+    "summary": "Use the present perfect when the action happened before now and is important now. Example: I have finished my homework."
+  },
+  "examples": [
+    "I have cleaned my room.",
+    "She has finished her lunch.",
+    "We have visited the museum.",
+    "He has lost his pencil."
+  ],
+  "reading": {
+    "title": "Ready for the Evening",
+    "text": "Our family is ready for the evening now. I have finished my homework, and my sister has washed the dishes. My father has closed the windows. My mother has made tea, so we can all sit together and relax."
+  },
+  "vocabulary": [
+    { "word": "finished", "translation": "закончил" },
+    { "word": "washed", "translation": "помыл" },
+    { "word": "closed", "translation": "закрыл" },
+    { "word": "made", "translation": "сделала" },
+    { "word": "relax", "translation": "отдыхать" }
+  ],
+  "exercises": [
+    { "id": "pp-1", "type": "fill-in", "prompt": "I have ___ my homework. (finish)", "answer": "finished" },
+    { "id": "pp-2", "type": "fill-in", "prompt": "She has ___ the table. (clean)", "answer": "cleaned" },
+    {
+      "id": "pp-3",
+      "type": "multiple-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": ["He has lost his key.", "He have lost his key.", "He has lose his key."],
+      "answer": "He has lost his key."
+    },
+    { "id": "pp-4", "type": "fill-in", "prompt": "We have ___ the museum. (visit)", "answer": "visited" },
+    { "id": "pp-5", "type": "fill-in", "prompt": "My brother has ___ breakfast. (eat)", "answer": "eaten" }
+  ]
+}
